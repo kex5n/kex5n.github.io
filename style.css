@@ -117,6 +117,12 @@ h2 {
   font-weight: 600;
 }
 
+.timeline-period {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
 .timeline-role {
   font-size: 0.85rem;
   color: var(--accent);
