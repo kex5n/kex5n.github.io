@@ -12,15 +12,44 @@
       <img class="avatar" src="avatar.jpeg" alt="石井 健太朗">
       <h1>石井 健太朗</h1>
       <p class="handle">@kex5n</p>
-      <p class="tagline">Data Engineer</p>
+      <p class="tagline">データ基盤エンジニア / マネージャー @ freee</p>
     </header>
 
     <section class="about">
       <h2>About</h2>
       <p>
-        データエンジニアとして、データ基盤の設計・構築・運用に取り組んでいます。
-        信頼性の高いデータパイプラインを構築し、データ駆動な意思決定を支えることに情熱を注いでいます。
+        全社のデータを安心して使える状態にすることと、AIから安全にデータを扱える仕組みづくりに取り組んでいます。
       </p>
+    </section>
+
+    <section class="highlights">
+      <h2>Highlights 2026</h2>
+      <div class="highlight-grid">
+        <div class="highlight-card">
+          <h3>データコントラクト</h3>
+          <p>データ基盤が取り込むサービスの開発チームと、データコントラクトを締結。テンプレートと運用モデルの設計から主導しました。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>データ分析 AI エージェント</h3>
+          <p>社内向け分析エージェントの本番基盤を構築し、全社に公開。MLflow を使った評価・トレース基盤も整備しています。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>BigQuery MCP サーバー</h3>
+          <p>AIからBigQueryを安全に使うためのMCPサーバーをGoで開発。OAuth認証、SQL解析による参照先の検証、クエリの実行制御などを実装しました。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>リアルタイムデータ統合</h3>
+          <p>DebeziumとKafkaを使ったCDCパイプラインで、ニアリアルタイムのデータ取り込みを検証しています。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>データ基盤の移行</h3>
+          <p>新しいデータ基盤への全社移行を、説明会の開催から利用者の支援、データとクエリの移行まで推進しています。</p>
+        </div>
+        <div class="highlight-card">
+          <h3>育成・マネジメント</h3>
+          <p>新卒エンジニア8名のメンタリングを担当。2026年7月からはマネジメントも兼務しています。</p>
+        </div>
+      </div>
     </section>
 
     <section class="experience">
@@ -30,9 +59,9 @@
           <div class="timeline-header">
             <h3>フリー株式会社</h3>
             <span class="timeline-period">2025.10 - 現在</span>
-            <span class="timeline-role">データエンジニア / チームリーダー</span>
+            <span class="timeline-role">データ基盤エンジニア / マネージャー</span>
           </div>
-          <p>データ基盤の設計・構築・運用。AI Readyなデータ基盤の推進。</p>
+          <p>データ基盤の設計・構築・運用。AI Readyなデータ基盤の推進。全社データ基盤移行の主導。</p>
         </div>
         <div class="timeline-item">
           <div class="timeline-header">
@@ -71,17 +100,43 @@
 
     <section class="skills">
       <h2>Skills</h2>
-      <ul class="skill-list">
-        <li>Python</li>
-        <li>SQL</li>
-        <li>dbt</li>
-        <li>BigQuery</li>
-        <li>GCP</li>
-        <li>Airflow</li>
-        <li>Ruby on Rails</li>
-        <li>React</li>
-        <li>Vue.js</li>
-      </ul>
+      <div class="skill-category">
+        <h3>Data</h3>
+        <ul class="skill-list">
+          <li>BigQuery</li>
+          <li>Athena</li>
+          <li>Glue</li>
+          <li>Iceberg</li>
+          <li>Kafka</li>
+          <li>Debezium</li>
+          <li>dbt</li>
+          <li>Airflow</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Infrastructure</h3>
+        <ul class="skill-list">
+          <li>Terraform</li>
+          <li>Google Cloud</li>
+          <li>AWS</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Languages</h3>
+        <ul class="skill-list">
+          <li>Python</li>
+          <li>Go</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>AI</h3>
+        <ul class="skill-list">
+          <li>MCP</li>
+          <li>MLflow</li>
+          <li>LLM Evaluation</li>
+        </ul>
+      </div>
     </section>
 
     <section class="talks">
@@ -97,12 +152,16 @@
           <p>freee / SpeakerDeck</p>
           <span class="tech-tag">AI / Analytics</span>
         </a>
+        <div class="project-card">
+          <h3>120個のデータコントラクトを結んだ話</h3>
+          <p>freee 技術の日 2026 / 2026.10</p>
+          <span class="tech-tag">Data Contract</span>
+        </div>
         <a href="https://speakerdeck.com/mot_techtalk/drivechart-oss" class="project-card" target="_blank" rel="noopener">
           <h3>DriveChart OSS</h3>
           <p>MOT / SpeakerDeck</p>
           <span class="tech-tag">OSS</span>
         </a>
-        <!-- 登壇資料を追加する場合はここに同じ形式で追加 -->
       </div>
     </section>
 
